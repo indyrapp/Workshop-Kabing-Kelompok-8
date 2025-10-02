@@ -1,0 +1,87 @@
+.container-content-gallery{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.gallery{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.card-gallery{
+    position: relative;
+}
+
+.img-gallery {
+    width: 360px;
+    height: 360px;
+    object-fit: cover;
+}
+
+.overlay-gallery{
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    width: 360px;
+    height: 360px;
+    background-color: rgba(0.5, 0.5, 0.5, 0.4);
+    color: white;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.card-gallery1{
+    position: relative;
+}
+
+.img-gallery1{
+    width: 720px;
+    height: 360px;
+    object-fit: cover;
+}
+
+.overlay-gallery1{
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    width: 720px;
+    height: 360px;
+    background-color: rgba(0.5, 0.5, 0.5, 0.4);
+    color: white;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.overlay-gallery p1{
+    font-size: 25px;
+}
+
+.overlay-gallery p2{
+    font-size: 15px;
+}
+
+.overlay-gallery1 p1{
+    font-size: 20px;
+}
+
+.overlay-gallery1 p2{
+    font-size: 15px;
+}
